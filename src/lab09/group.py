@@ -12,7 +12,7 @@ def ensure_storage(path):
     p = Path(path)
     if p.suffix != '.csv': raise ValueError('Файл должен быть в .csv формате')
     if not p.exists():
-        p.parent.mkdir(parents=True, exist_ok=True)
+        p.parent.mkdir(parents=True)
         p.write_text(','.join(STUDENT_FIELDS), encoding='utf-8')
     
 
